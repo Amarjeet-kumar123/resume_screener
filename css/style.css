@@ -1,0 +1,114 @@
+/* Global body styling */
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    color: #333;
+}
+
+/* Headings */
+h2 {
+    color: #222;
+    font-size: 2.5rem; /* bigger font */
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Forms & tables container */
+form, table {
+    background: #ffffff;
+    padding: 30px 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+    width: 100%;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Input fields */
+input[type=text], input[type=email], input[type=password], select {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    transition: 0.3s;
+}
+
+input[type=text]:focus, input[type=email]:focus, input[type=password]:focus, select:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 8px rgba(0,123,255,0.3);
+    outline: none;
+}
+
+/* Buttons */
+button {
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    border-radius: 12px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Table styling */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 1.1rem;
+}
+
+th, td {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background: #6a11cb;
+    color: white;
+    font-size: 1.2rem;
+}
+
+tr:hover {
+    background: #f1f1f1;
+}
+
+/* Links */
+a {
+    color: #2575fc;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #6a11cb;
+}
+
+/* Responsive for mobile */
+@media(max-width: 768px){
+    form, table {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+
+    button {
+        width: 100%;
+        padding: 15px;
+        font-size: 1.1rem;
+    }
+}
